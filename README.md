@@ -29,23 +29,6 @@ Wizdary（Wizardry Variants Daphne）钓鱼上钩监视工具。
 4. 启动游戏（建议在 Steam 中启用相关手柄/Steam 输入）
 5. 钓鱼时关注窗口颜色与可选提示音
 
-## 从源码运行
-
-```bat
-pip install -r requirements.txt
-python rumble_pad_monitor.py
-```
-
-或双击 `run.bat`（无控制台，依赖本机 Python）。
-
-## 打包 exe
-
-```bat
-build_exe.bat
-```
-
-生成：`dist\WizdaryHookMonitor_v1.0.exe`
-
 ## 无责审言
 
 1. 如果你使用该监控软件，游戏账号出现任何问题，如封号、无法启动、被判定为作弊软件，我不会承担任何责任

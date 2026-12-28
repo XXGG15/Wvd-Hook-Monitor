@@ -21,8 +21,6 @@ Wizdary（Wizardry Variants Daphne）钓鱼上钩监视工具。
 2. [ViGEmBus 1.22.0](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0)  
    安装后在设备管理器中应能看到：`Nefarius Virtual Gamepad Emulation Bus`
 
-本程序以 exe 方式分发时**不需要**安装 Python。从源码运行时需要 Python 3 + `vgamepad==0.1.0`。
-
 ## 使用方法
 
 1. 安装 ViGEmBus
@@ -62,3 +60,5 @@ build_exe.bat
 - 本项目：MIT（见 `LICENSE`）
 - [vgamepad](https://github.com/yannbouteiller/vgamepad)
 - [ViGEmBus](https://github.com/nefarius/ViGEmBus)（请从官方 Releases 安装，勿从不明来源下载）
+- 开发协助：Grok (xAI)
+- 依赖：[vgamepad](https://github.com/yannbouteiller/vgamepad)、[ViGEmBus](https://github.com/nefarius/ViGEmBus)
